@@ -1,0 +1,13 @@
+.chess_browser_data/
+screenshots/
+*.gif
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
